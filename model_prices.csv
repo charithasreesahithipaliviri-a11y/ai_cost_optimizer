@@ -1,0 +1,65 @@
+model,input_usd_per_1m,output_usd_per_1m,per_request_usd,pricing_basis,source,litellm_key,confidence,note,source_url
+gpt-4-0613,30.0,60.0,0.0,official API price,LiteLLM registry,gpt-4-0613,high,,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+gpt-4-0314,30.0,60.0,0.0,official API price,LiteLLM registry,gpt-4,high,"No 0314 key; uses base gpt-4 (8k) price, which 0314 shared",https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+gpt-4-1106-preview,10.0,30.0,0.0,official API price,LiteLLM registry,gpt-4-1106-preview,high,,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+gpt-4-0125-preview,10.0,30.0,0.0,official API price,LiteLLM registry,azure/gpt-4-0125-preview,high,Azure key; same list price as OpenAI,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+claude-2.1,8.0,24.0,0.0,official API price,LiteLLM registry,anthropic.claude-v2:1,high,Bedrock key; same as Anthropic API list price,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+claude-2.0,8.0,24.0,0.0,official API price,LiteLLM registry,anthropic.claude-v2:1,high,Claude 2.0 and 2.1 had the same list price,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+claude-1,8.0,24.0,0.0,official API price,LiteLLM registry,anthropic.claude-v1,high,Price after Anthropic's 2023 cut,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+mistral-medium,2.7,8.1,0.0,official API price,Mistral launch price (mistral-medium-2312),,medium,"LiteLLM ""mistral/mistral-medium"" now points to Medium 3, a different model; use the 2023 price",
+gpt-3.5-turbo-0613,1.5,2.0,0.0,official API price,OpenAI legacy pricing (4k context),,medium,Removed from LiteLLM; 2023 list price $0.0015/$0.002 per 1K,
+gpt-3.5-turbo-0314,1.5,2.0,0.0,official API price,OpenAI legacy pricing,,medium,Launched at a flat $0.002/1K; legacy price table lists $1.50/$2.00,
+gpt-3.5-turbo-1106,1.0,2.0,0.0,official API price,LiteLLM registry,gpt-3.5-turbo-1106,high,,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+claude-instant-1,0.8,2.4,0.0,official API price,LiteLLM registry,anthropic.claude-instant-v1,high,,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+gpt-3.5-turbo-0125,0.5,1.5,0.0,official API price,LiteLLM registry,gpt-3.5-turbo-0125,high,,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+gemini-pro,0.5,1.5,0.0,official API price,Google Gemini 1.0 Pro pricing,,high,Gemini 1.0 Pro,
+gemini-pro-dev-api,0.5,1.5,0.0,official API price,Google Gemini 1.0 Pro pricing,,high,Gemini 1.0 Pro,
+palm-2,0.125,0.125,0.0,official API price,Vertex AI chat-bison (legacy),,low,Google billed PaLM 2 per 1K characters; this token price is approximate,
+pplx-70b-online,0.0,2.8,0.005,official API price,LiteLLM registry + Perplexity $5 per 1K requests search fee,perplexity/pplx-70b-online,medium,Online model: output tokens plus $0.005 per request for web search (included in per_request_usd),https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+pplx-7b-online,0.0,0.28,0.005,official API price,LiteLLM registry + Perplexity $5 per 1K requests search fee,perplexity/pplx-7b-online,medium,Online model: output tokens plus $0.005 per request for web search (included in per_request_usd),https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+llama-2-70b-chat,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,70B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+llama2-70b-steerlm-chat,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,70B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+mixtral-8x7b-instruct-v0.1,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,"46.7B parameters; mixture-of-experts, priced on total parameters",https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+nous-hermes-2-mixtral-8x7b-dpo,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,"46.7B parameters; mixture-of-experts, priced on total parameters",https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+wizardlm-70b,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,70B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+tulu-2-dpo-70b,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,70B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+deepseek-llm-67b-chat,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,67B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+qwen1.5-72b-chat,0.9,0.9,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-41.1b-80b,medium,72B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+vicuna-33b,0.8,0.8,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-21.1b-41b,medium,33B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+yi-34b-chat,0.8,0.8,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-21.1b-41b,medium,34B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+codellama-34b-instruct,0.8,0.8,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-21.1b-41b,medium,34B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+guanaco-33b,0.8,0.8,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-21.1b-41b,medium,33B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+mpt-30b-chat,0.8,0.8,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-21.1b-41b,medium,30B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+vicuna-13b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+llama-2-13b-chat,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+llama-13b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+wizardlm-13b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+koala-13b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+alpaca-13b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+gpt4all-13b-snoozy,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,13B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+oasst-pythia-12b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,12B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+dolly-v2-12b,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,12B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+RWKV-4-Raven-14B,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,14B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+qwen-14b-chat,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,14B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+solar-10.7b-instruct-v1.0,0.3,0.3,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-8.1b-21b,medium,10.7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+vicuna-7b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+llama-2-7b-chat,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+mistral-7b-instruct,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+mistral-7b-instruct-v0.2,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+zephyr-7b-beta,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+zephyr-7b-alpha,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+openchat-3.5,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+openchat-3.5-0106,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+starling-lm-7b-alpha,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+openhermes-2.5-mistral-7b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+dolphin-2.2.1-mistral-7b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+stripedhyena-nous-7b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7.6B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+qwen1.5-7b-chat,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+mpt-7b-chat,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+stablelm-tuned-alpha-7b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,7B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+chatglm-6b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,6B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+chatglm2-6b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,6B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+chatglm3-6b,0.2,0.2,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-4.1b-8b,medium,6B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+qwen1.5-4b-chat,0.1,0.1,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-up-to-4b,medium,4B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+fastchat-t5-3b,0.1,0.1,0.0,"open-weight, Together AI size tier",LiteLLM registry,together-ai-up-to-4b,medium,3B parameters,https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+falcon-180b-chat,,,0.0,unpriced,,,none,180B parameters is above the largest Together size tier (110B),

@@ -1,0 +1,21 @@
+policy,operating point,val savings %,test savings %,savings 95% CI,test worse %,worse 95% CI,sent cheap %,"vs Pair history, cost-aware (pts, 95% CI)"
+Random,quality_guard,17.9,19.5,17.1 to 21.9,11.0,9.8 to 12.1,22.6,-15.1 (-18.5 to -11.6)
+Random,budget_60,40.0,42.5,39.6 to 45.2,23.2,21.6 to 24.8,48.9,+11.1 (9.5 to 12.8)
+Cost only,quality_guard,36.1,35.3,32.1 to 38.1,10.8,9.7 to 12.0,21.4,+0.7 (-2.2 to 3.6)
+Cost only,budget_60,40.0,39.7,36.6 to 42.8,12.6,11.3 to 13.8,24.7,+0.5 (-0.5 to 1.5)
+"Pair history, cost-aware",quality_guard,36.7,34.5,31.6 to 37.3,11.0,9.8 to 12.2,23.5,—
+"Pair history, cost-aware",budget_60,40.2,38.5,35.5 to 41.3,12.1,10.9 to 13.3,25.8,—
+Neural P(ok),quality_guard,16.3,15.8,14.0 to 17.6,10.9,9.8 to 12.2,30.7,-18.7 (-21.8 to -15.3)
+Neural P(ok),budget_60,40.0,40.4,37.7 to 43.0,25.4,23.9 to 26.9,63.5,+13.3 (11.8 to 15.0)
+"Neural, cost-aware",quality_guard,35.2,32.9,30.1 to 35.7,11.2,10.0 to 12.4,25.4,-1.7 (-3.8 to 0.5)
+"Neural, cost-aware",budget_60,40.0,38.3,35.5 to 41.0,13.2,11.9 to 14.4,29.9,+1.1 (0.3 to 1.9)
+"Pair + neural, cost-aware",quality_guard,35.8,33.7,30.9 to 36.5,11.0,9.9 to 12.1,26.0,-0.8 (-2.9 to 1.2)
+"Pair + neural, cost-aware",budget_60,40.0,38.1,35.3 to 41.0,13.1,11.9 to 14.4,30.0,+1.0 (0.3 to 1.8)
+"Pair first, neural within pair",quality_guard,36.4,33.5,30.5 to 36.2,10.6,9.4 to 11.7,22.8,-1.1 (-1.9 to -0.3)
+"Pair first, neural within pair",budget_60,40.1,38.5,35.6 to 41.3,12.2,10.9 to 13.4,25.8,+0.1 (-0.1 to 0.3)
+"Pair + neural + Jev, cost-aware",quality_guard,33.5,32.2,29.5 to 35.0,11.3,10.1 to 12.4,26.2,-2.3 (-4.4 to -0.3)
+"Pair + neural + Jev, cost-aware",budget_60,40.0,37.4,34.7 to 40.3,13.8,12.6 to 15.1,31.9,+1.7 (1.0 to 2.5)
+"Pair + Jev, cost-aware",quality_guard,34.8,31.2,28.3 to 33.9,10.4,9.2 to 11.5,22.6,-3.4 (-4.8 to -2.1)
+"Pair + Jev, cost-aware",budget_60,40.0,36.5,33.8 to 39.3,12.5,11.2 to 13.7,27.0,+0.4 (-0.0 to 0.9)
+Oracle,quality_guard,67.5,64.4,62.3 to 66.4,9.7,8.5 to 10.8,62.8,+29.9 (27.1 to 32.8)
+Oracle,budget_60,40.2,37.5,34.8 to 40.4,0.0,0.0 to 0.0,53.2,-12.1 (-13.3 to -10.9)

@@ -1,0 +1,50 @@
+{
+  "task": "task4",
+  "rows_test": 2737,
+  "n_features": 81,
+  "models_trained": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "Naive Bayes"
+  ],
+  "chosen_hyperparameters": {
+    "Logistic Regression": {
+      "C": 0.05
+    },
+    "Decision Tree": {
+      "max_depth": 5
+    },
+    "Random Forest": {
+      "max_depth": null,
+      "min_samples_leaf": 10
+    },
+    "Naive Bayes": {
+      "var_smoothing": 1e-05
+    }
+  },
+  "selection_split": "validation",
+  "evaluation_split": "test (evaluated once)",
+  "test_macro_f1": {
+    "Logistic Regression": 0.573,
+    "Decision Tree": 0.5744,
+    "Random Forest": 0.5778,
+    "Naive Bayes": 0.5791
+  },
+  "test_brier": {
+    "Logistic Regression": 0.2406,
+    "Decision Tree": 0.2405,
+    "Random Forest": 0.2394,
+    "Naive Bayes": 0.3589
+  },
+  "jev_ran": false,
+  "jev_note": "Jev is benchmarked in Task 5",
+  "routing_model": "Random Forest",
+  "quality_floor": 0.9,
+  "locked_threshold": 0.61,
+  "test_avg_cost_per_1k": 8.3294,
+  "test_cost_reduction_vs_premium": 0.1591,
+  "test_quality_retained": 0.8864,
+  "seed": 42,
+  "timestamp_utc": "2026-12-06 04:36:59"
+}

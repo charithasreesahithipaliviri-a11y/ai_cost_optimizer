@@ -1,0 +1,21 @@
+{
+  "task": "task6",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "representations": [
+    "TF-IDF",
+    "Neural"
+  ],
+  "best_router_variant": "Neural router, privileged",
+  "jev_in_stacker": true,
+  "device": "cuda",
+  "noise_ceiling_agreement": 0.8027,
+  "noise_ceiling_auc": 0.934,
+  "ceiling_auc_ci": [
+    0.901,
+    0.962
+  ],
+  "test_savings_reference_pct": 34.5,
+  "test_savings_pair_plus_neural_pct": 33.7,
+  "seed": 42,
+  "timestamp_utc": "2026-12-06 04:13:27"
+}

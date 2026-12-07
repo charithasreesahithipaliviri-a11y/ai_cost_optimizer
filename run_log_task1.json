@@ -1,0 +1,18 @@
+{
+  "task": "task1",
+  "source": "Hugging Face: lmarena-ai/arena-human-preference-55k",
+  "rows": 57477,
+  "seed": 42,
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "split_counts": {
+    "train": 40198,
+    "val": 8788,
+    "test": 8491
+  },
+  "unique_prompts": 51734,
+  "candidate_pairs_min_obs": 100,
+  "candidate_pairs": 138,
+  "timestamp_utc": "2026-12-06 04:28:27"
+}

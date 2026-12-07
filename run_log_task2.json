@@ -1,0 +1,12 @@
+{
+  "task": "task2",
+  "tokenizer": "tiktoken cl100k_base",
+  "min_pair_obs": 100,
+  "min_cost_ratio": 2.0,
+  "models_priced": 63,
+  "pairs_min_obs": 138,
+  "pairs_priced": 138,
+  "pairs_eligible": 87,
+  "eligible_test_rows": 2737,
+  "timestamp_utc": "2026-12-06 04:31:49"
+}

@@ -1,0 +1,20 @@
+{
+  "task": "task5",
+  "classifier_source": "Task 4 predictions file",
+  "best_classifier": "Random Forest",
+  "recommended_policy": "Pair history, cost-aware",
+  "jev_scores": false,
+  "jev_model": null,
+  "max_worse": 0.1,
+  "budget": 0.6,
+  "bootstrap_resamples": 1000,
+  "seed": 42,
+  "test_rows": 2737,
+  "val_rows": 2761,
+  "jev_snapshot": null,
+  "jev_requests": null,
+  "jev_total_cost_usd": null,
+  "recommended_test_savings_pct": 34.5,
+  "recommended_test_worse_pct": 11.0,
+  "timestamp_utc": "2026-12-06 04:08:18"
+}

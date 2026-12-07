@@ -1,0 +1,42 @@
+{
+  "Random": {
+    "quality_guard": 0.7791719935442601,
+    "budget_60": 0.5276185561278985
+  },
+  "Cost only": {
+    "quality_guard": 0.01417007492779328,
+    "budget_60": 0.013425768968659268
+  },
+  "Pair history, cost-aware": {
+    "quality_guard": 0.014192003286036462,
+    "budget_60": 0.013120708082767689
+  },
+  "Neural P(ok)": {
+    "quality_guard": 0.6050683489680576,
+    "budget_60": 0.5140430717520423
+  },
+  "Neural, cost-aware": {
+    "quality_guard": 0.013917504259961572,
+    "budget_60": 0.012852795193878943
+  },
+  "Pair + neural, cost-aware": {
+    "quality_guard": 0.013806737247226678,
+    "budget_60": 0.012769418431844972
+  },
+  "Pair first, neural within pair": {
+    "quality_guard": 0.014192839516988787,
+    "budget_60": 0.013121473350246967
+  },
+  "Pair + neural + Jev, cost-aware": {
+    "quality_guard": 0.013882689018446298,
+    "budget_60": 0.012507927731662195
+  },
+  "Pair + Jev, cost-aware": {
+    "quality_guard": 0.014531284961290818,
+    "budget_60": 0.0132424875678674
+  },
+  "Oracle": {
+    "quality_guard": 0.015452000493000646,
+    "budget_60": 0.11381880087952757
+  }
+}

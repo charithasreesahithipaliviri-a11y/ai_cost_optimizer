@@ -1,0 +1,12 @@
+router,within-pair test AUC,from
+Pair history only,0.5,Task 5
+"Random forest, 81 features",0.5267796532679956,Task 5
+Jev zero-shot,0.527277867416647,Task 5
+"TF-IDF neural router, plain",0.5394737664713277,Task 6
+"TF-IDF neural router, privileged",0.5171323274187941,Task 6
+"Qwen3 neural router, plain",0.5559569119374366,Task 6
+"Qwen3 neural router, privileged",0.5613522754852203,Task 6
+Stacked: pair + neural,0.5642768633048542,Task 6
+Stacked: pair + neural + Jev,0.5718582495168263,Task 6
+Stacked: pair + Jev,0.527277867416647,Task 6
+Knows answer lengths and refusals (impossible),0.6104220352508422,reference

@@ -1,0 +1,46 @@
+{
+  "max_worse": 0.1,
+  "budget": 0.6,
+  "cutoffs": {
+    "Random": {
+      "quality_guard": 0.7791719935442601,
+      "budget_60": 0.5276185561278985
+    },
+    "Cost only": {
+      "quality_guard": 0.01417007492779328,
+      "budget_60": 0.013425768968659268
+    },
+    "Pair history": {
+      "quality_guard": 0.6060757639334393,
+      "budget_60": 0.553481694993024
+    },
+    "Pair history, cost-aware": {
+      "quality_guard": 0.014192003286036462,
+      "budget_60": 0.013120708082767689
+    },
+    "Decision Tree": {
+      "quality_guard": 0.6270945757514104,
+      "budget_60": 0.5594149909864582
+    },
+    "Logistic Regression": {
+      "quality_guard": 0.609561503889102,
+      "budget_60": 0.5357093182281356
+    },
+    "Naive Bayes": {
+      "quality_guard": 0.9845723792829272,
+      "budget_60": 0.2786870771768799
+    },
+    "Random Forest": {
+      "quality_guard": 0.6093959908533093,
+      "budget_60": 0.5324097039868042
+    },
+    "Random Forest, cost-aware": {
+      "quality_guard": 0.014561241662496909,
+      "budget_60": 0.013511238598472709
+    },
+    "Oracle": {
+      "quality_guard": 0.015452000493000646,
+      "budget_60": 0.11381880087952757
+    }
+  }
+}

@@ -1,0 +1,21 @@
+policy,operating point,test $/1k,savings %,savings 95% CI,worse %,worse 95% CI,good %,sent cheap %,"vs Cost only (pts, 95% CI)"
+Random,budget_60,5.7,42.5,39.6 to 45.2,23.2,21.6 to 24.8,64.0,48.9,+10.6 (8.9 to 12.4)
+Cost only,budget_60,5.97,39.7,36.6 to 42.8,12.6,11.3 to 13.8,67.9,24.7,—
+Pair history,budget_60,6.18,37.6,35.0 to 40.5,21.6,20.1 to 23.2,70.6,55.3,+9.0 (7.2 to 10.8)
+"Pair history, cost-aware",budget_60,6.1,38.5,35.5 to 41.3,12.1,10.9 to 13.3,69.7,25.8,-0.5 (-1.5 to 0.5)
+Decision Tree,budget_60,6.05,38.9,36.5 to 41.7,22.6,21.1 to 24.2,70.0,57.3,+10.1 (8.2 to 12.0)
+Logistic Regression,budget_60,6.1,38.4,35.6 to 41.1,22.8,21.3 to 24.4,70.0,57.6,+10.3 (8.4 to 12.1)
+Naive Bayes,budget_60,5.71,42.3,39.7 to 45.0,23.8,22.4 to 25.3,68.9,58.7,+11.3 (9.5 to 13.2)
+Random Forest,budget_60,6.15,37.9,35.3 to 40.6,23.0,21.5 to 24.6,70.2,58.6,+10.5 (8.5 to 12.5)
+"Random Forest, cost-aware",budget_60,6.15,37.9,35.2 to 40.8,12.8,11.6 to 14.0,70.0,28.4,+0.3 (-0.9 to 1.4)
+Oracle,budget_60,6.19,37.5,34.8 to 40.4,0.0,0.0 to 0.0,100.0,53.2,-12.6 (-13.8 to -11.3)
+Random,quality_guard,7.97,19.5,17.1 to 21.9,11.0,9.8 to 12.1,69.3,22.6,-15.8 (-19.2 to -12.3)
+Cost only,quality_guard,6.41,35.3,32.1 to 38.1,10.8,9.7 to 12.0,69.1,21.4,—
+Pair history,quality_guard,8.39,15.3,13.4 to 17.1,10.7,9.6 to 11.9,74.5,30.4,-19.9 (-23.3 to -16.3)
+"Pair history, cost-aware",quality_guard,6.48,34.5,31.6 to 37.3,11.0,9.8 to 12.2,70.3,23.5,-0.7 (-3.6 to 2.2)
+Decision Tree,quality_guard,8.47,14.5,12.6 to 16.4,10.2,9.1 to 11.3,73.1,26.8,-20.6 (-24.0 to -17.3)
+Logistic Regression,quality_guard,8.26,16.6,14.6 to 18.7,11.0,9.9 to 12.2,73.8,29.7,-18.6 (-21.9 to -15.0)
+Naive Bayes,quality_guard,8.19,17.3,15.3 to 19.4,10.7,9.7 to 11.9,73.9,29.5,-17.8 (-21.6 to -13.9)
+Random Forest,quality_guard,8.33,15.9,14.2 to 17.7,11.4,10.3 to 12.6,73.5,31.5,-19.2 (-22.8 to -15.5)
+"Random Forest, cost-aware",quality_guard,6.6,33.3,30.4 to 36.2,10.5,9.4 to 11.7,71.2,23.7,-1.9 (-4.7 to 1.2)
+Oracle,quality_guard,3.52,64.4,62.3 to 66.4,9.7,8.5 to 10.8,90.3,62.8,+29.2 (26.5 to 31.8)

@@ -1,0 +1,82 @@
+feature,group,description
+log_prompt_tokens,prompt,log(1 + prompt tokens)
+log_prompt_chars,prompt,log(1 + prompt characters)
+n_lines,prompt,lines in the prompt (capped at 50)
+n_turns,prompt,user turns (capped at 10)
+n_qmarks,prompt,question marks (capped at 5)
+non_ascii_share,prompt,share of non-ASCII characters (proxy for non-English)
+starts_wh,prompt,opens with a question word
+is_greeting,prompt,short greeting or test message
+has_code,prompt,Task 1: contains code
+has_math,prompt,Task 1: math-style prompt
+is_question,prompt,"Task 1: contains ""?"""
+is_short,prompt,Task 1: under 10 words
+is_long,prompt,Task 1: over 200 words
+multi_turn,prompt,Task 1: more than one turn
+kw_writing,prompt,keyword group: writing
+kw_translate,prompt,keyword group: translate
+kw_roleplay,prompt,keyword group: roleplay
+kw_summarize,prompt,keyword group: summarize
+kw_list,prompt,keyword group: list
+kw_reasoning,prompt,keyword group: reasoning
+kw_opinion,prompt,keyword group: opinion
+kw_explain,prompt,keyword group: explain
+kw_technical,prompt,keyword group: technical
+cheap=RWKV-4-Raven-14B,model,one-hot: cheap model is RWKV-4-Raven-14B
+cheap=alpaca-13b,model,one-hot: cheap model is alpaca-13b
+cheap=chatglm3-6b,model,one-hot: cheap model is chatglm3-6b
+cheap=claude-1,model,one-hot: cheap model is claude-1
+cheap=claude-2.0,model,one-hot: cheap model is claude-2.0
+cheap=claude-2.1,model,one-hot: cheap model is claude-2.1
+cheap=claude-instant-1,model,one-hot: cheap model is claude-instant-1
+cheap=deepseek-llm-67b-chat,model,one-hot: cheap model is deepseek-llm-67b-chat
+cheap=gemini-pro,model,one-hot: cheap model is gemini-pro
+cheap=gemini-pro-dev-api,model,one-hot: cheap model is gemini-pro-dev-api
+cheap=gpt-3.5-turbo-0314,model,one-hot: cheap model is gpt-3.5-turbo-0314
+cheap=gpt-3.5-turbo-0613,model,one-hot: cheap model is gpt-3.5-turbo-0613
+cheap=gpt-3.5-turbo-1106,model,one-hot: cheap model is gpt-3.5-turbo-1106
+cheap=koala-13b,model,one-hot: cheap model is koala-13b
+cheap=llama-2-13b-chat,model,one-hot: cheap model is llama-2-13b-chat
+cheap=llama-2-70b-chat,model,one-hot: cheap model is llama-2-70b-chat
+cheap=mistral-7b-instruct,model,one-hot: cheap model is mistral-7b-instruct
+cheap=mistral-medium,model,one-hot: cheap model is mistral-medium
+cheap=mixtral-8x7b-instruct-v0.1,model,one-hot: cheap model is mixtral-8x7b-instruct-v0.1
+cheap=oasst-pythia-12b,model,one-hot: cheap model is oasst-pythia-12b
+cheap=openchat-3.5,model,one-hot: cheap model is openchat-3.5
+cheap=palm-2,model,one-hot: cheap model is palm-2
+cheap=qwen-14b-chat,model,one-hot: cheap model is qwen-14b-chat
+cheap=solar-10.7b-instruct-v1.0,model,one-hot: cheap model is solar-10.7b-instruct-v1.0
+cheap=starling-lm-7b-alpha,model,one-hot: cheap model is starling-lm-7b-alpha
+cheap=tulu-2-dpo-70b,model,one-hot: cheap model is tulu-2-dpo-70b
+cheap=vicuna-13b,model,one-hot: cheap model is vicuna-13b
+cheap=vicuna-33b,model,one-hot: cheap model is vicuna-33b
+cheap=vicuna-7b,model,one-hot: cheap model is vicuna-7b
+cheap=wizardlm-70b,model,one-hot: cheap model is wizardlm-70b
+cheap=zephyr-7b-beta,model,one-hot: cheap model is zephyr-7b-beta
+premium=claude-1,model,one-hot: premium model is claude-1
+premium=claude-2.0,model,one-hot: premium model is claude-2.0
+premium=claude-2.1,model,one-hot: premium model is claude-2.1
+premium=claude-instant-1,model,one-hot: premium model is claude-instant-1
+premium=gpt-3.5-turbo-0314,model,one-hot: premium model is gpt-3.5-turbo-0314
+premium=gpt-3.5-turbo-0613,model,one-hot: premium model is gpt-3.5-turbo-0613
+premium=gpt-4-0125-preview,model,one-hot: premium model is gpt-4-0125-preview
+premium=gpt-4-0314,model,one-hot: premium model is gpt-4-0314
+premium=gpt-4-0613,model,one-hot: premium model is gpt-4-0613
+premium=gpt-4-1106-preview,model,one-hot: premium model is gpt-4-1106-preview
+premium=koala-13b,model,one-hot: premium model is koala-13b
+premium=llama-2-13b-chat,model,one-hot: premium model is llama-2-13b-chat
+premium=llama-2-70b-chat,model,one-hot: premium model is llama-2-70b-chat
+premium=mistral-medium,model,one-hot: premium model is mistral-medium
+premium=mixtral-8x7b-instruct-v0.1,model,one-hot: premium model is mixtral-8x7b-instruct-v0.1
+premium=pplx-70b-online,model,one-hot: premium model is pplx-70b-online
+premium=pplx-7b-online,model,one-hot: premium model is pplx-7b-online
+premium=vicuna-13b,model,one-hot: premium model is vicuna-13b
+premium=vicuna-33b,model,one-hot: premium model is vicuna-33b
+premium=yi-34b-chat,model,one-hot: premium model is yi-34b-chat
+log_cost_ratio,model,log(premium cost / cheap cost) from Task 2
+cheap_win_rate,historical,"cheap model win rate, smoothed, out-of-fold"
+cheap_tie_rate,historical,"cheap model tie rate, smoothed, out-of-fold"
+prem_win_rate,historical,"premium model win rate, smoothed, out-of-fold"
+prem_tie_rate,historical,"premium model tie rate, smoothed, out-of-fold"
+win_rate_gap,historical,cheap win rate minus premium win rate
+pair_ok_rate,historical,"cheap model won or tied in this pair, smoothed, out-of-fold"

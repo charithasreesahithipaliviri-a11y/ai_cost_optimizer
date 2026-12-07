@@ -1,0 +1,17 @@
+{
+  "task": "task3",
+  "rows": 18035,
+  "n_features": 81,
+  "n_prompt": 23,
+  "n_model": 52,
+  "n_historical": 6,
+  "k_folds": 5,
+  "smooth_m": 20,
+  "seed": 42,
+  "split_counts": {
+    "train": 12537,
+    "val": 2761,
+    "test": 2737
+  },
+  "timestamp_utc": "2026-12-06 04:33:39"
+}
