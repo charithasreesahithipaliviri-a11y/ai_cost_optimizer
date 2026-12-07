@@ -3,7 +3,7 @@
 Applied Machine Learning, Fall 2026, Team Project 5.
 Team: Elizabeth Basta, Charitha Sree Sahithi Paliviri, Ananya Ramachandran Kamalakannan, Erik Schmitz, Bhavya Preethika Vatsavayi
 
-**Blog:** [add link here]
+**Blog:** https://elliebasta1.substack.com/p/when-is-a-cheaper-llm-good-enough
 
 ## What this project does
 
