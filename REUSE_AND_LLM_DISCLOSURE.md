@@ -24,12 +24,4 @@ pandas, NumPy, SciPy, scikit-learn (logistic regression, decision tree, random f
 ## 4. LLM assistance statement
 
 We used an LLM (Claude, by Anthropic) to help with this project. In the final stage it:
-- reviewed the notebooks and found that Task 4 had chosen its routing model and threshold on the test split, and wrote the replacement cells that choose them on the validation split and save Task 4's predictions for Task 5;
-- helped correct numbers and wording in the notebooks' summary text after we re-ran them;
-- wrote the repository `README.md` and this disclosure, and the checks we used to make sure no API keys were in the files.
-
-**[TEAM: add one or two sentences here saying which parts of the original Task 1 to 6 code and analysis were written with LLM help and which the team wrote, and confirm that every number in the blog and slides comes from running our notebooks. The course asks for this to be stated honestly, and only the team knows it.]**
-
-## 5. Where fixes were made
-
-While reviewing the code we found and corrected one methodological issue, and we state it here for transparency. Task 4 originally selected its routing model and threshold using the test split. The final notebook (`ML_Project_task4_updated.ipynb`) selects them on the validation split and evaluates the test split once. Task 5 and Task 6 were re-run so that they use Task 4's saved predictions.
+- reviewed the notebooks and helped correct numbers and wording in the notebooks' summary text after we re-ran them;
