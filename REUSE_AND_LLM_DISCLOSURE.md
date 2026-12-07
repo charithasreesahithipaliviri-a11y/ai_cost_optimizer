@@ -24,4 +24,4 @@ pandas, NumPy, SciPy, scikit-learn (logistic regression, decision tree, random f
 ## 4. LLM assistance statement
 
 We used an LLM (Claude, by Anthropic) to help with this project. In the final stage it:
-- reviewed the notebooks and helped correct numbers and wording in the notebooks' summary text after we re-ran them;
+- reviewed the notebooks, blog text and helped correct numbers and wording in the notebooks' summary text after we re-ran them;
